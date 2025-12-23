@@ -91,6 +91,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  padding-bottom: 20px;
 }
 
 /* Individual Todo Item (for future JS) */
@@ -103,4 +104,27 @@ body {
   align-items: center;
   font-size: 0.95rem;
   color: #333;
+}
+
+ul li{
+list-style: none;
+font-size: 17px;
+padding: 12px 8px 12px 50px;
+user-select: none;
+cursor: pointer;
+position: relative;
+}
+
+ul li::before{
+  content: '';
+  position: absolute;
+  height: 23px;
+  width: 23px;
+  border-radius: 50%;
+  background-color: #333;
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 8px;
+
 }

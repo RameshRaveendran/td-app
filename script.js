@@ -2,6 +2,7 @@
 
 const addBtn = document.getElementById('addBtn');
 const list = document.getElementById('todoInput')
+const listContainer = document.getElementById('todoList');
 
 addBtn.addEventListener("click", () => {
   const value = list.value.trim();
@@ -14,13 +15,15 @@ addBtn.addEventListener("click", () => {
     });
     return;
   }
-      console.log(value)
-
-  Swal.fire({
-    icon: "success",
-    title: "You Entered",
-    text: value,
-  });
+    console.log(value)
+    let li = document.createElement('li');
+    li.innerHTML = addBtn.value;
+    listContainer.appendChild(li);
+//   Swal.fire({
+//     icon: "success",
+//     title: "You Entered",
+//     text: value,
+//   });
 });
 
 
